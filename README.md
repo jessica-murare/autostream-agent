@@ -24,7 +24,7 @@ cp .env.example .env
 python agent.py
 ```
 
-## Architecture (~200 words)
+## Architecture 
 
 This agent is built using **LangGraph** — a graph-based orchestration framework from LangChain. LangGraph was chosen over AutoGen because it offers **explicit state management** via a typed `AgentState` dictionary, deterministic node routing via conditional edges, and a clean separation of concerns between classification, retrieval, and tool execution.
 
